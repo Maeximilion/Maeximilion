@@ -21,11 +21,11 @@ Python, Git and GitHub, Google Apps Script, Google Workspace, Claude Code, promp
 ## Recently updated repositories
 
 <!-- REPOS:START -->
-- **[roads-of-jade](https://github.com/Maeximilion/roads-of-jade)** – Independent PC MMORPG prototype with open-world trade, escorts and ambushes in a shared persistent world. <sub>Python · updated 10.12.2026</sub>
-- **[Maex-Voice-Agent](https://github.com/Maeximilion/Maex-Voice-Agent)** – AI phone agent for restaurants: takes reservations, pickup and delivery orders by phone. The model understands, code and database decide. Pilot stage, not live. <sub>Python · updated 10.12.2026</sub>
+- **[Maex-Voice-Agent](https://github.com/Maeximilion/Maex-Voice-Agent)** – AI phone agent for restaurants: takes reservations, pickup and delivery orders by phone. The model understands, code and database decide. Pilot stage, not live. <sub>Python · updated 11.12.2026</sub>
+- **[roads-of-jade](https://github.com/Maeximilion/roads-of-jade)** – Independent PC MMORPG prototype with open-world trade, escorts and ambushes in a shared persistent world. <sub>Python · updated 11.12.2026</sub>
 - **[MaexSocial](https://github.com/Maeximilion/MaexSocial)** – AI-powered local visibility, social media operations and creative production. Discovery and gated development. <sub>TypeScript · updated 01.12.2026</sub>
 
-<sub>Updated automatically on 10.12.2026</sub>
+<sub>Updated automatically on 11.12.2026</sub>
 <!-- REPOS:END -->
 
 ## Contact
