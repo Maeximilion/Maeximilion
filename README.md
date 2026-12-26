@@ -25,7 +25,7 @@ Python, Git and GitHub, Google Apps Script, Google Workspace, Claude Code, promp
 - **[Maex-Voice-Agent](https://github.com/Maeximilion/Maex-Voice-Agent)** – AI phone agent for restaurants: takes reservations, pickup and delivery orders by phone. The model understands, code and database decide. Pilot stage, not live. <sub>Python · updated 23.12.2026</sub>
 - **[MaexSocial](https://github.com/Maeximilion/MaexSocial)** – AI-powered local visibility, social media operations and creative production. Discovery and gated development. <sub>TypeScript · updated 01.12.2026</sub>
 
-<sub>Updated automatically on 25.12.2026</sub>
+<sub>Updated automatically on 26.12.2026</sub>
 <!-- REPOS:END -->
 
 ## Contact
